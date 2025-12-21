@@ -1,17 +1,19 @@
 ## Hi there 👋 Welcome to OpenLith
 
 ### 🌍 What is OpenLith?
-**OpenLith** is an open-source collective dedicated to the **democratization of AI, Web3 data, and decentralized applications.**
 
-The name "Lith" refers to the *Lithosphere*—the rigid, outermost shell of a planet. Just as a civilization requires solid ground to flourish, OpenLith provides the **immutable technical foundation** for a new digital era. We build infrastructure that ensures data sovereignty and prevents the monopolization of intelligence by centralized entities.
+**OpenLith** is an open-source collective dedicated to architecting the **AI-native foundation of a new digital era.**
+
+The name "Lith" refers to the **Lithosphere**—the rigid, outermost shell of a planet. In the previous era, software was built on human-coded logic; in the new era, software must be built on the bedrock of artificial intelligence. Just as a civilization requires solid ground to flourish, OpenLith provides the **immutable technical strata** for decentralized intelligence. We are moving beyond the volatile "Cloud" to build the "Lith": a permanent, transparent, and sovereign infrastructure that prevents the monopolization of intelligence.
 
 ---
 
 ### 🚀 Our Core Mission
-* **AI Democratization:** Implementing Federated Learning and transparent data pipelines to ensure AI belongs to everyone, not just big tech.
-* **Web3 Data Integrity:** Leveraging blockchain to secure data ownership and build trustless platforms for the decentralized web.
-* **Universal Access:** Creating open-standard platforms where developers can build and deploy applications without gatekeepers.
-* **Open Infrastructure:** Designing the "bedrock" layers of the stack to be modular, scalable, and community-driven.
+
+* **AI-Centric Foundation:** Reimagining the software stack from the ground up to be AI-native, ensuring that intelligent applications are built on a secure, efficient, and decentralized architecture.
+* **AI Democratization:** Implementing Federated Learning and transparent data pipelines to ensure that high-performance AI belongs to the global community, not just a few centralized entities.
+* **Web3 Data Integrity:** Utilizing blockchain to "petrify" data ownership—creating a trustless and immutable layer for data provenance in the age of generative intelligence.
+* **Open Infrastructure:** Designing the "bedrock" layers of the technology stack to be modular and community-driven, ensuring universal access without digital gatekeepers.
 
 ---
 
