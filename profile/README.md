@@ -17,6 +17,15 @@ The name "Lith" refers to the **Lithosphere**—the rigid, outermost shell of a 
 
 ---
 
+### 🛠 Open-Source Projects
+
+The OpenLith ecosystem is built on a stack of high-precision tools designed for the next generation of decentralized intelligence.
+
+- **[BMB (Bare-Metal-Banter)](https://github.com/openlith/bmb)** : A zero-ambiguity, contract-verified programming language designed to eliminate runtime errors in AI-native and safety-critical systems.
+- **[Gotgan](https://www.google.com/search?q=https://github.com/openlith/gotgan)** | The hybrid package manager for BMB, bridging native contract-based modules with the Rust/Cargo ecosystem.
+
+---
+
 ### 🌈 How to Get Involved
 We believe in a future built by the community. Whether you are a developer, a data scientist, or a Web3 enthusiast, there is a place for you:
 * **Contribute:** Check out our `Good First Issue` labels in individual repositories.
